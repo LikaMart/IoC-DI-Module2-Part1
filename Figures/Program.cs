@@ -8,11 +8,11 @@ using Microsoft.Extensions.Logging;
 
 Console.OutputEncoding = System.Text.Encoding.UTF8;
 
-// Composition Root — აქ ვწყვეტთ, რომელი რეალიზაცია გამოიყენება.
+// Composition Root - აქ ვწყვეტთ, რომელი რეალიზაცია გამოიყენება.
 var builder = Host.CreateApplicationBuilder(args);
 builder.Logging.ClearProviders();
 
-// Task 3: სახელი და ნახატი — ეკრანზე ან ფაილში (appsettings.json -> Output)
+// Task 3: სახელი და ნახატი - ეკრანზე ან ფაილში (appsettings.json -> Output)
 builder.Services.AddOutputs(
     builder.Configuration["Output:Name"],
     builder.Configuration["Output:Drawing"]);

@@ -8,12 +8,12 @@ using Microsoft.Extensions.Logging;
 
 Console.OutputEncoding = System.Text.Encoding.UTF8;
 
-// Composition Root — ერთადერთი ადგილი, სადაც ვწყვეტთ, რომელი რეალიზაცია
+// Composition Root - ერთადერთი ადგილი, სადაც ვწყვეტთ, რომელი რეალიზაცია
 // გამოიყენება. დანარჩენი კლასები მხოლოდ ინტერფეისებს ითხოვენ.
 var builder = Host.CreateApplicationBuilder(args);
 builder.Logging.ClearProviders();
 
-// Task 1: სახელი და ხმა — ეკრანზე ან ფაილში (appsettings.json -> Output)
+// Task 1: სახელი და ხმა - ეკრანზე ან ფაილში (appsettings.json -> Output)
 builder.Services.AddOutputs(
     builder.Configuration["Output:Name"],
     builder.Configuration["Output:Sound"]);

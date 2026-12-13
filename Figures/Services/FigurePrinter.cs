@@ -5,7 +5,7 @@ using Microsoft.Extensions.DependencyInjection;
 namespace Figures.Services;
 
 // Task 3: ფიგურის სახელის და ვიზუალური გამოსახულების გამოტანა.
-// FigurePrinter თავად არ ირჩევს, სად დაწეროს — ორივე IOutput-ს
+// FigurePrinter თავად არ ირჩევს, სად დაწეროს - ორივე IOutput-ს
 // კონსტრუქტორით იღებს (Constructor Injection).
 public class FigurePrinter
 {

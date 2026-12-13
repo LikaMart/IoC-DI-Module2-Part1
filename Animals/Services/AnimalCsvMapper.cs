@@ -5,7 +5,7 @@ using Common.Storage;
 namespace Animals.Services;
 
 // CSV სტრიქონი: Type;Name;Age;Extra
-// Extra — მემკვიდრე კლასის საკუთარი ველი (Breed, IsIndoor, MilkPerDay, CanFly).
+// Extra - მემკვიდრე კლასის საკუთარი ველი (Breed, IsIndoor, MilkPerDay, CanFly).
 public class AnimalCsvMapper : ICsvMapper<Animal>
 {
     private static readonly CultureInfo Culture = CultureInfo.InvariantCulture;

@@ -7,8 +7,8 @@ namespace Common;
 public static class ServiceCollectionExtensions
 {
     // ორი IOutput-ის რეგისტრაცია გასაღებებით:
-    //   "name"    — სად გამოჩნდეს სახელი
-    //   "details" — სად გამოჩნდეს ხმა / ვიზუალური გამოსახულება
+    //   "name"    - სად გამოჩნდეს სახელი
+    //   "details" - სად გამოჩნდეს ხმა / ვიზუალური გამოსახულება
     public static IServiceCollection AddOutputs(
         this IServiceCollection services, string? nameOutput, string? detailsOutput)
     {

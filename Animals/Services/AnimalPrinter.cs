@@ -5,7 +5,7 @@ using Microsoft.Extensions.DependencyInjection;
 namespace Animals.Services;
 
 // Task 1: ცხოველის სახელის და ხმის გამოტანა.
-// AnimalPrinter თავად არ ირჩევს, სად დაწეროს (ეკრანზე თუ ფაილში) —
+// AnimalPrinter თავად არ ირჩევს, სად დაწეროს (ეკრანზე თუ ფაილში) -
 // ორივე IOutput-ს კონსტრუქტორით იღებს (Constructor Injection).
 // რომელი რეალიზაცია მოვა, ამას Program.cs / appsettings.json წყვეტს.
 public class AnimalPrinter

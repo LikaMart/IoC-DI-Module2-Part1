@@ -5,7 +5,7 @@ using Figures.Models;
 namespace Figures.Services;
 
 // CSV სტრიქონი: Type;Symbol;A;B
-// A, B — ფიგურის ზომები (Rectangle: Width;Height, დანარჩენებს მხოლოდ A აქვთ).
+// A, B - ფიგურის ზომები (Rectangle: Width;Height, დანარჩენებს მხოლოდ A აქვთ).
 public class FigureCsvMapper : ICsvMapper<Figure>
 {
     private static readonly CultureInfo Culture = CultureInfo.InvariantCulture;

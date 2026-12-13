@@ -482,5 +482,7 @@ $RECYCLE.BIN/
 *.swp
 
 # program output
-**/output/
-**/data/
+Animals/output/
+Figures/output/
+Animals/data/
+Figures/data/
